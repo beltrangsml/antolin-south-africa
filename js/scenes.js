@@ -176,7 +176,7 @@
         <button class="btn" data-w="lev">Leveraged parent (today)</button>
       </div>
       <div class="lens" data-s="5" data-fx="unfold" style="margin-top:20px;max-width:1500px"><div class="tag">Critical lens</div>
-        <p>With a leveraged parent, a <b>joint venture or customer-funded structure</b> ties with wholly owned FDI: for new capital it deserves a real comparison, not automatic rejection.</p></div>`,
+        <p>With a leveraged parent, a <b>joint venture or customer-funded structure</b> ties with wholly owned FDI: for new capital it deserves a real comparison, not automatic rejection. <b>Greenfield vs brownfield:</b> upgrading or leasing existing sites keeps capital and exit cost lower than building new.</p></div>`,
     init(el) {
       const hm = el.querySelector('#hm');
       hm.innerHTML = `<div class="h0"></div>${CRIT.map((c, i) => `<div class="h" style="--k:${i}" data-c="${i}"><span>${c}</span><b>×2</b></div>`).join('')}<div class="h" style="--k:6">Total</div>` +
@@ -439,7 +439,7 @@
           <div class="panel" data-s="2" data-fx="slide-r" id="rm-detail" style="min-height:220px"><div class="tag">Select a risk</div><h3 id="rm-n">—</h3><p id="rm-e">Click a bubble to see the evidence.</p></div>
           <div class="lens" data-s="3" data-fx="unfold"><div class="tag">CAGE · Ghemawat (2001)</div><p><b>Administrative</b> distance (B-BBEE, APDP2, trade policy) is now a bigger source of uncertainty than geographic distance, which co-location already solved.</p></div>
           <div class="panel" data-s="4" data-fx="drop"><div class="tag green">Faster hedge: diversify customers</div>
-            <p style="margin-top:6px">VW small SUV at Kariega (2027) · Chery at Rosslyn · Stellantis at Coega (≥ 2028). <span class="dim">AfCFTA (1.4bn people) is a long-term option, not a short-term hedge.</span></p></div>
+            <p style="margin-top:6px">VW small SUV at Kariega (2027) · Chery at Rosslyn · Stellantis at Coega (≥ 2028). <span class="dim">Mercedes-Benz: a target.</span></p></div>
         </div>
       </div>`,
     init(el) {
@@ -552,7 +552,7 @@
         <tr><td>VWSA internal quality audit score</td><td>93%</td><td class="cyan">≥ 95%</td></tr>
         <tr><td>Revenue from the largest customer (VW)</td><td>≈ 50%</td><td class="cyan">&lt; 40%</td></tr>
         <tr><td>Sales from smart or lighting modules</td><td>0% · passive parts only</td><td class="cyan">15%</td></tr>
-        <tr><td>Renewable share of plant electricity</td><td>≈ 10% · coal-heavy grid</td><td class="cyan">40%</td></tr>
+        <tr><td>Renewable share of plant electricity</td><td>≈ 10% (group: 24%)</td><td class="cyan">40%</td></tr>
       </table>`,
     step(el, n) {
       el.querySelectorAll('.phase').forEach(p => p.classList.toggle('on', n >= +p.dataset.p));
@@ -591,14 +591,14 @@
       ${head('06 · Capital allocation', 'Spend in the <em>right order</em>.')}
       <div style="display:flex;flex-direction:column;gap:16px;margin-top:40px">
         ${[['1', 'Balance sheet and European consolidation', 'Required by the restructuring; without it nothing else can be financed', 100, ''],
-           ['2', 'Order-backed growth where margins are higher', 'Technology Solutions: sales +14.4%, EBITDA margin 16.7% (January–September 2026)', 72, ''],
+           ['2', 'Order-backed growth: higher margins first, Asia selectively', 'Technology Solutions +14.4%, 16.7% margin · India and ASEAN only against orders (Asia sales −18.9% in 2026)', 72, ''],
            ['3', 'South Africa: maintain, then selective upgrades', 'Profitable only if tied to nominated programmes, with AIS grants and customer-paid tooling', 46, 'cyan']]
           .map((r, i) => `<div data-s="${i + 1}" data-fx="none" class="cap-row" style="display:grid;grid-template-columns:90px 1fr;gap:24px;align-items:center">
             <div class="big ${r[4]}" style="font-size:90px">${r[0]}</div>
             <div class="panel" style="width:${r[3]}%;${r[4] ? 'border-color:var(--cyan);background:rgba(255,107,44,.08)' : ''}"><h3>${r[1]}</h3><p>${r[2]}</p></div></div>`).join('')}
       </div>
       <div class="lens" data-s="3" data-fx="unfold" style="margin-top:28px"><div class="tag">Real options · Kogut &amp; Kulatilaka (1994)</div><p>South Africa is a <b>cash-generating, selectively upgraded node</b>, not the group's next big bet. Each stage buys the right, not the obligation, to invest in the next.</p></div>`,
-    notes: ['Priority 1: fix the balance sheet and Europe. Without it, nothing is financeable.', 'Priority 2: electronics and lighting, the group\'s best business in 2026. Not "India": Antolín sold three companies there.', 'Priority 3: South Africa — maintain, upgrade only against contracts.', 'Real options: each gate buys the right, not the obligation, to invest.']
+    notes: ['Priority 1: fix the balance sheet and Europe. Without it, nothing is financeable.', 'Priority 2: electronics and lighting first. Asia (India, ASEAN) grows faster, but comparable sales there fell 18.9% to September 2026 and three Indian companies were sold, so only against orders.', 'Priority 3: South Africa — maintain, upgrade only against contracts.', 'Real options: each gate buys the right, not the obligation, to invest.']
   },
 
   { id: 'myths', section: 'close', title: 'Claims vs reality', cam: [8900, 500, 1.2], steps: 5, manualFrom: 0,
