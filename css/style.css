@@ -581,12 +581,13 @@ table.tbl{font-size:21px} table.tbl th{font-size:15px}
 @keyframes carSweep{from{background-position:120% 0}to{background-position:-30% 0}}
 
 /* ===== v6 · loss waterfall ===== */
-.wf-chart{position:relative;height:440px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:10px}
+.wf-chart{position:relative;height:440px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:10px}
 .wf-col{position:relative}
 .wf-zero{position:absolute;left:0;right:0;bottom:150px;border-top:1px dashed var(--line2)}
 .wf-bar{position:absolute;left:18%;right:18%;bottom:calc(150px + var(--off,0) * .75px);height:calc(var(--h) * .75px);border-radius:6px;transform:scaleY(0);transition:transform 1s var(--ease)}
 .wf-bar.pos{background:linear-gradient(#ffb27c,#c8642c);transform-origin:bottom;transition-delay:.5s}
 .wf-bar.neg{background:repeating-linear-gradient(135deg,rgba(255,75,43,.85) 0 10px,rgba(255,75,43,.55) 10px 20px);transform-origin:top;transition-delay:1.3s}
+.wf-bar.neg.d1{transition-delay:1s;opacity:.55}
 .wf-bar.res{background:#ff4b2b;transform-origin:top;transition-delay:2.1s;box-shadow:0 0 30px rgba(255,75,43,.5)}
 .scene.active .wf-bar{transform:none}
 .wf-col b{position:absolute;top:0;left:0;right:0;text-align:center;font:400 50px var(--head);color:var(--ink)}

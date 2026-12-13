@@ -493,7 +493,7 @@
         <div class="rv">
           <div class="tag">Group debt being restructured</div>
           <div class="big red slam-num" style="font-size:150px;margin:12px 0">€1.2–1.3<span style="font-size:80px">bn</span></div>
-          <p class="lead">Most lending banks back the restructuring plan; the bondholder deadline was extended to 25 November 2026.</p>
+          <p class="lead">The group has an agreement with its main banks and is negotiating a recapitalisation with its bondholders.</p>
           <p class="cite" style="margin-top:10px">elEconomista (2026)</p>
         </div>
         <div data-s="1" data-fx="flip" class="panel">
@@ -507,32 +507,34 @@
           <p class="cite" style="margin-top:12px">Mundoplast (2026) · 2024 figures implied by the reported changes</p>
         </div>
       </div>
-      <div class="lens" data-s="2" data-fx="wipe" style="margin-top:34px"><div class="tag">The constraint</div><p style="font-size:26px">Every euro invested in South Africa competes with <b>debt service</b> and with <b>order-backed growth in Asia</b>. A plan that assumes generous new capital from Burgos is not feasible.</p></div>`,
+      <div class="lens" data-s="2" data-fx="wipe" style="margin-top:34px"><div class="tag">The constraint</div><p style="font-size:26px">Every euro invested in South Africa competes with <b>debt service</b> and with <b>higher-margin, order-backed programmes</b> elsewhere. A plan that assumes generous new capital from Burgos is not feasible.</p></div>`,
     enter(el) { el.querySelectorAll('.bar i').forEach(i => { const w = i.style.width; i.style.width = '0'; setTimeout(() => i.style.width = w, 400); }); },
-    notes: ['Start with what limits us: €1.2–1.3bn of debt in restructuring.', 'Sales fell 11.1% (4.6% like-for-like), net loss €81m, but €4.7bn in new orders.', 'Conclusion: every euro for SA competes with debt service and Asia. Our plan is built for that.']
+    notes: ['Start with what limits us: €1.2–1.3bn of debt in restructuring.', 'Sales fell 11.1% (4.6% like-for-like), net loss €81m, but €4.7bn in new orders.', 'Conclusion: every euro for SA competes with debt service and higher-margin programmes. Our plan is built for that.']
   },
 
-  { id: 'why-sa', section: 'plan', title: 'Loss-making: why South Africa?', cam: [6650, 0, 1.1], steps: 3,
+  { id: 'why-sa', section: 'plan', title: 'Loss-making: why South Africa?', cam: [6650, 0, 1.1], steps: 4,
     html: `
-      ${head('05 · The obvious question', 'A loss-making group. <em>Why South Africa?</em>')}
+      ${head('05 · The obvious question', 'Debt eats the profit. <em>Why South Africa?</em>')}
       <div style="display:grid;grid-template-columns:640px 1fr;gap:60px;margin-top:34px;align-items:start">
         <div class="panel wf">
           <div class="tag">Antolín group · 2025 (€m)</div>
           <div class="wf-chart">
-            <div class="wf-col"><div class="wf-bar pos" style="--h:296"></div><b>296</b><span>EBITDA<br>plants earn money</span></div>
-            <div class="wf-col"><div class="wf-bar neg" style="--h:377;--off:-81"></div><b class="red">−377</b><span>Depreciation, <em>interest on €1.2–1.3bn debt</em>, restructuring</span></div>
-            <div class="wf-col"><div class="wf-bar res" style="--h:81;--off:-81"></div><b class="red">−81</b><span>Net result</span></div>
+            <div class="wf-col"><div class="wf-bar pos" style="--h:296"></div><b>296</b><span>EBITDA<br>the business earns</span></div>
+            <div class="wf-col"><div class="wf-bar neg d1" style="--h:269;--off:27"></div><b>−269</b><span>Depreciation<br>and one-offs</span></div>
+            <div class="wf-col"><div class="wf-bar neg" style="--h:105;--off:-78"></div><b class="red">−105</b><span><em>Interest and financial costs</em></span></div>
+            <div class="wf-col"><div class="wf-bar res" style="--h:81;--off:-81"></div><b class="red">−81</b><span>Net result<br>(incl. −3 tax)</span></div>
             <div class="wf-zero"></div>
           </div>
-          <p class="cite" style="margin-top:14px">Mundoplast (2026) · gap = EBITDA − net result</p>
+          <p class="cite" style="margin-top:14px">Grupo Antolín consolidated annual accounts 2025 · operating profit €27m</p>
         </div>
         <div style="display:flex;flex-direction:column;gap:16px">
-          <div class="panel" data-s="1" data-fx="slide-r"><div class="tag">01 · The loss is financial, not operational</div><p>The lines make money (7.9% EBITDA margin). What sinks the result is <b>interest on the debt</b> in Burgos, not the plants in Kariega or Rosslyn.</p></div>
-          <div class="panel" data-s="2" data-fx="slide-r"><div class="tag">02 · We do not go: we are already there</div><p>VW, BMW, Ford and Toyota build in SA and source next door. Leaving would mean <b>losing global programmes</b>, not saving money.</p></div>
-          <div class="panel" data-s="3" data-fx="slide-r" style="border-color:var(--cyan);background:rgba(255,107,44,.1)"><div class="tag">03 · So South Africa must pay its own way</div><p>Customer-paid tooling, AIS grants and solar PPAs: SA <b>generates cash that services the debt</b> instead of consuming it.</p></div>
+          <div class="panel" data-s="1" data-fx="slide-r"><div class="tag">01 · The loss is financial, not operational</div><p>The business still makes an <b>operating profit (€27m)</b>. It is <b>€105m of financial costs</b> on the group's debt that turns it into a loss.</p></div>
+          <div class="panel" data-s="2" data-fx="slide-r"><div class="tag">02 · But 2026 shows a profit?</div><p><b>+€24.4m</b> to September, thanks to <b>selling three companies in India</b> (€159m). Third quarter alone: about <b>−€32m</b>. The problem is not solved.</p></div>
+          <div class="panel" data-s="3" data-fx="slide-r"><div class="tag">03 · We do not go: we are already there</div><p>VW, BMW, Ford and Toyota build in SA and source next door. Leaving would mean <b>losing global programmes</b>, not saving money.</p></div>
+          <div class="panel" data-s="4" data-fx="slide-r" style="border-color:var(--cyan);background:rgba(255,107,44,.1)"><div class="tag">04 · So South Africa must pay its own way</div><p>Customer-paid tooling, AIS grants and solar PPAs: SA must <b>generate cash that helps service the debt</b>, not consume it.</p></div>
         </div>
       </div>`,
-    notes: ['Ask it before the professor does: the group lost €81m in 2025. Why spend anything in South Africa?', '1: EBITDA is +€296m. The €377m gap is depreciation, interest on €1.2–1.3bn of debt and restructuring: a balance-sheet problem, not a plant problem.', '2: Antolín is already there, next to its customers. Leaving loses programmes.', '3: Therefore our plan is capital-light: SA earns cash for the group, it does not ask for it.']
+    notes: ['Ask it before the professor does: the group lost €81m in 2025. Why spend anything in South Africa?', '1: EBITDA €296m, operating profit +€27m, then −€105m of financial costs: net −€81m. Annual accounts 2025. South African results are not published separately.', '2: If asked about 2026: nine-month attributable profit €24.4m, but H1 was €56.4m with the India capital gain, so Q3 alone was about −€32m (our subtraction).', '3: Antolín is already there, next to its customers. Leaving loses programmes.', '4: Therefore our plan is capital-light: SA earns cash for the group, it does not ask for it.']
   },
 
   { id: 'roadmap', section: 'plan', title: 'Protect, Adapt, Scale', cam: [7000, -300, 1.2], steps: 4,
@@ -589,14 +591,14 @@
       ${head('06 · Capital allocation', 'Spend in the <em>right order</em>.')}
       <div style="display:flex;flex-direction:column;gap:16px;margin-top:40px">
         ${[['1', 'Balance sheet and European consolidation', 'Required by the restructuring; without it nothing else can be financed', 100, ''],
-           ['2', 'Asian growth backed by orders (India, ASEAN)', 'Faster-growing vehicle markets; new plants already committed', 72, ''],
+           ['2', 'Order-backed growth where margins are higher', 'Technology Solutions: sales +14.4%, EBITDA margin 16.7% (January–September 2026)', 72, ''],
            ['3', 'South Africa: maintain, then selective upgrades', 'Profitable only if tied to nominated programmes, with AIS grants and customer-paid tooling', 46, 'cyan']]
           .map((r, i) => `<div data-s="${i + 1}" data-fx="none" class="cap-row" style="display:grid;grid-template-columns:90px 1fr;gap:24px;align-items:center">
             <div class="big ${r[4]}" style="font-size:90px">${r[0]}</div>
             <div class="panel" style="width:${r[3]}%;${r[4] ? 'border-color:var(--cyan);background:rgba(255,107,44,.08)' : ''}"><h3>${r[1]}</h3><p>${r[2]}</p></div></div>`).join('')}
       </div>
       <div class="lens" data-s="3" data-fx="unfold" style="margin-top:28px"><div class="tag">Real options · Kogut &amp; Kulatilaka (1994)</div><p>South Africa is a <b>cash-generating, selectively upgraded node</b>, not the group's next big bet. Each stage buys the right, not the obligation, to invest in the next.</p></div>`,
-    notes: ['Priority 1: fix the balance sheet and Europe. Without it, nothing is financeable.', 'Priority 2: Asia, where orders already exist.', 'Priority 3: South Africa — maintain, upgrade only against contracts.', 'Real options: each gate buys the right, not the obligation, to invest.']
+    notes: ['Priority 1: fix the balance sheet and Europe. Without it, nothing is financeable.', 'Priority 2: electronics and lighting, the group\'s best business in 2026. Not "India": Antolín sold three companies there.', 'Priority 3: South Africa — maintain, upgrade only against contracts.', 'Real options: each gate buys the right, not the obligation, to invest.']
   },
 
   { id: 'myths', section: 'close', title: 'Claims vs reality', cam: [8900, 500, 1.2], steps: 5, manualFrom: 0,
