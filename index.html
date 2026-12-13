@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grupo Antolín in South Africa · Protect, Adapt, then Scale</title>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=16">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="viewport">
+  <div id="stage">
+    <i class="reg tl"></i><i class="reg tr"></i><i class="reg bl"></i><i class="reg br"></i>
+    <header id="hud-top">
+      <div class="brand">[ Grupo Antolín <b>—</b> South Africa ]</div>
+      <div id="hud-sections"></div>
+      <div id="hud-speaker"></div>
+    </header>
+    <div id="scenes"></div>
+    <div id="streak"><i></i><b></b></div>
+    <footer id="hud-bottom">
+      <div id="hud-chapter"></div>
+      <div id="stepdots"></div>
+      <div class="hud-tag">UFV · International strategy · 2026</div>
+    </footer>
+    <div id="notes"></div>
+    <div id="help">
+      <b>→ / Space / PgDn</b> next scene (or finish the current one)<br>
+      <b>← / PgUp</b> back<br>
+      <b>1 – 7</b> jump to a block<br>
+      <b>P</b> presenter view (notes) in another window<br>
+      <b>N</b> notes on this screen<br>
+      <b>F</b> full screen<br>
+      <b>W</b> send a wave<br>
+      <b>S</b> ambient sound on / off<br>
+      <b>B</b> black screen<br>
+      <b>C</b> hide the frame<br>
+      <b>H</b> this help
+    </div>
+    <div id="black"></div>
+  </div>
+</div>
+<div id="pv"></div>
+<script src="js/data.js?v=16"></script>
+<script src="js/shore.js?v=16"></script>
+<script src="js/geo-sa.js?v=16"></script>
+<script src="js/bg.js?v=16"></script>
+<script src="js/ambient.js?v=16"></script>
+<script src="js/scenes.js?v=16"></script>
+<script src="js/app.js?v=16"></script>
+</body>
+</html>
