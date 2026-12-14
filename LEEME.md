@@ -29,7 +29,7 @@ si la escena aún se está reproduciendo, el primer **→** la completa al momen
 | W | mandar una ola |
 | S | sonido ambiente (olas muy bajas) on / off |
 | D | (escena JIS) simula el fallo de la línea |
-| V | (vídeo) pausa / reproduce |
+| V · clic en el vídeo | (vídeo) pausa / reproduce · clic o arrastrar en la barra, o en un capítulo, salta a ese momento |
 | B | pantalla en negro |
 | C | ocultar el marco |
 | H | ayuda |

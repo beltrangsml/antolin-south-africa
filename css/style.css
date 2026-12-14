@@ -547,6 +547,17 @@ table.tbl{font-size:21px} table.tbl th{font-size:15px}
 .layer{border-radius:12px}
 
 /* cover → video: the wave washes the cover away, then the video surfaces */
+.v-wrap video{cursor:pointer}
+.v-seek{position:relative;padding:14px 0;margin:-14px 0;cursor:pointer;touch-action:none}
+.v-chapters i{pointer-events:none}
+.v-knob{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan);pointer-events:none}
+.v-tip{position:absolute;bottom:34px;transform:translateX(-50%);padding:6px 10px;border-radius:6px;background:rgba(10,7,5,.92);border:1px solid var(--line2);font:15px var(--mono);color:var(--ink);opacity:0;pointer-events:none}
+.v-seek:hover .v-tip{opacity:1}
+.v-labels span{cursor:pointer} .v-labels span:hover{color:var(--ink)}
+.v-time{font:14px var(--mono);letter-spacing:.08em;color:var(--ink);margin-bottom:14px;text-shadow:0 0 8px #000}
+.v-play{position:absolute;left:50%;top:50%;width:130px;height:130px;margin:-65px 0 0 -65px;border-radius:50%;background:rgba(10,7,5,.72);border:2px solid var(--cyan);z-index:3;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s}
+.v-play::after{content:"";position:absolute;left:50px;top:36px;border-style:solid;border-width:29px 0 29px 44px;border-color:transparent transparent transparent var(--cyan)}
+.v-wrap.paused .v-play{opacity:1;pointer-events:auto}
 #s-video .v-wrap{opacity:0;transition:opacity 1.2s ease}
 #s-video.active .v-wrap{opacity:1;transition-delay:1.3s}
 #s-title.leave-fwd{transition-duration:1.4s!important;filter:blur(14px);transform:scale(1.06) translateY(-30px)}
@@ -603,3 +614,10 @@ table.tbl{font-size:21px} table.tbl th{font-size:15px}
 .pin-h.on i.r2{animation-delay:1.2s}
 svg:has(.jis-flow),svg:has(.export-arc){will-change:transform}
 .scene.reset *{transition:none!important}
+
+body.clean #hud-top,body.clean #hud-bottom,body.clean #hud-top *,body.clean #hud-bottom *,body.clean .reg{pointer-events:none}
+/* video controls: only on mouse movement or while paused, over a shade that covers the burned-in footer */
+.v-wrap .v-bar{left:0;right:0;bottom:0;padding:56px 84px 30px;background:linear-gradient(transparent,rgba(0,0,0,.94) 42%);opacity:0;pointer-events:none;transition:opacity .35s}
+.v-wrap.ui .v-bar,.v-wrap.paused .v-bar,.v-wrap.missing .v-bar{opacity:1;pointer-events:auto}
+.v-wrap.ui video{cursor:pointer} .v-wrap:not(.ui):not(.paused) video{cursor:none}
+.v-wrap:not(.missing) .v-tag{display:none}

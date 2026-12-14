@@ -71,11 +71,12 @@
         <div class="v-ph">
           <div class="kicker">Context · narrated by Rodrigo Morales</div>
           <div class="big">Video goes here</div>
-          <p class="lead" style="text-align:center">Save it as <b class="mono">assets/video/context.mp4</b>. Until then this placeholder runs a 4:00 rehearsal timer. Press → to skip.</p>
+          <p class="lead" style="text-align:center">Save it as <b class="mono">assets/video/context.mp4</b>. Until then this placeholder runs a 3:37 rehearsal timer. Press → to skip.</p>
           <div class="big cyan mono" id="v-sim" style="font-size:64px">00:00</div>
         </div>
         <div class="v-tag">CONTEXT · RODRIGO MORALES</div>
-        <div class="v-bar"><div class="v-chapters"></div><div class="v-labels"></div></div>
+        <div class="v-play"></div>
+        <div class="v-bar"><div class="v-time"></div><div class="v-seek"><div class="v-chapters"></div><div class="v-knob"></div><div class="v-tip"></div></div><div class="v-labels"></div></div>
       </div>`,
     init(el) {
       const v = el.querySelector('video'), wrap = el.querySelector('.v-wrap');
@@ -86,6 +87,28 @@
       v.addEventListener('error', () => wrap.classList.add('missing'));
       v.src = window.VIDEO_SRC;
       this._sim = 0;
+      /* mouse: click the picture to pause; click or drag the bar (or a chapter name) to jump */
+      const me = this, seek = el.querySelector('.v-seek'), tip = el.querySelector('.v-tip');
+      const toggle = () => { clearTimeout(me._pt); v.paused ? v.play().catch(() => {}) : v.pause(); };
+      const jump = t => { if (!v.duration) return; clearTimeout(me._pt); v.currentTime = Math.max(0, Math.min(t, v.duration - 0.5)); };
+      const frac = e => { const r = seek.getBoundingClientRect(); return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)); };
+      const clock = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+      el.querySelectorAll('video,.v-play').forEach(n => n.addEventListener('click', toggle));
+      v.addEventListener('pause', () => wrap.classList.toggle('paused', !v.ended));
+      v.addEventListener('play', () => wrap.classList.remove('paused'));
+      let drag = false;
+      seek.addEventListener('pointerdown', e => { drag = true; seek.setPointerCapture(e.pointerId); jump(frac(e) * v.duration); });
+      seek.addEventListener('pointermove', e => {
+        const f = frac(e); tip.style.left = f * 100 + '%'; tip.textContent = clock(f * (v.duration || L));
+        if (drag) jump(f * v.duration);
+      });
+      seek.addEventListener('pointerup', () => { drag = false; });
+      seek.addEventListener('pointercancel', () => { drag = false; });
+      el.querySelectorAll('.v-labels span').forEach((s, i) => s.addEventListener('click', () => jump(C[i].t + 0.1)));
+      let idle;
+      wrap.addEventListener('pointermove', () => { wrap.classList.add('ui'); clearTimeout(idle); idle = setTimeout(() => wrap.classList.remove('ui'), 2500); });
+      wrap.addEventListener('pointerleave', () => wrap.classList.remove('ui'));
+      this._clock = clock;
     },
     enter(el, api) {
       const v = el.querySelector('video'), wrap = el.querySelector('.v-wrap'), me = this;
@@ -106,6 +129,8 @@
         last = t;
         const cur = missing ? me._sim : v.currentTime, len = missing ? L : (v.duration || L);
         if (missing) el.querySelector('#v-sim').textContent = String(Math.floor(cur / 60)).padStart(2, '0') + ':' + String(Math.floor(cur % 60)).padStart(2, '0');
+        el.querySelector('.v-time').textContent = me._clock(cur) + ' / ' + me._clock(len);
+        el.querySelector('.v-knob').style.left = Math.min(1, cur / len) * 100 + '%';
         C.forEach((c, i) => {
           const end = C[i + 1] ? C[i + 1].t * len / L : len, st = c.t * len / L;
           bars[i].style.width = Math.max(0, Math.min(1, (cur - st) / (end - st))) * 100 + '%';
@@ -117,8 +142,8 @@
       requestAnimationFrame(loop);
     },
     leave(el) { this._on = false; clearTimeout(this._pt); el.querySelector('video').pause(); },
-    key(k, el) { if (k === 'v' || k === 'V') { const v = el.querySelector('video'); v.paused ? v.play() : v.pause(); } },
-    notes: ['Rodrigo\'s video plays (4:00). It advances to Santi automatically when it ends.', 'V = pause / play the video. → skips it.']
+    key(k, el) { if (k === 'v' || k === 'V') { clearTimeout(this._pt); const v = el.querySelector('video'); v.paused ? v.play() : v.pause(); } },
+    notes: ['Rodrigo\'s video plays (3:37). It advances to Santi automatically when it ends.', 'Mouse: click the picture to pause, click or drag the bar (or a chapter name) to jump. V = pause / play. → skips it.']
   },
 
   /* ================= SANTI · ENTRY MODE ================= */
