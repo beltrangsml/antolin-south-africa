@@ -147,9 +147,9 @@
   },
 
   /* ================= SANTI · ENTRY MODE ================= */
-  { id: 'map', section: 'entry', title: 'Four plants, three clusters', cam: [900, 300, 1.25], steps: 5,
+  { id: 'map', section: 'entry', title: 'Four sites, three clusters', cam: [900, 300, 1.25], steps: 5,
     html: `
-      ${head('02 · Entry mode', 'Four plants. <em>Three clusters.</em>')}
+      ${head('02 · Entry mode', 'Four sites. <em>Three clusters.</em>')}
       <div class="sa-wrap" style="left:${MAP.x}px;top:${MAP.y}px;transform:scale(${MAP.s})">
         <canvas class="sa-cv" width="${G.w * 2}" height="${G.h * 2}" style="width:${G.w}px;height:${G.h}px"></canvas>
         <svg class="sa-map" viewBox="0 0 ${G.w} ${G.h}" width="${G.w}" height="${G.h}">
@@ -180,7 +180,7 @@
           <div class="sa-card-d"><span>${pl.oem} · ${pl.car}</span><b>${pl.mode}</b></div></div>`).join('')}
       <div class="lens" data-s="5" data-fx="wipe" style="position:absolute;left:${CARD_X}px;top:${CARD_Y[3] + 160}px;width:700px">
         <div class="tag">Indirect exporter · 80.3 % → EU + UK</div><p>Antolín sells locally, but most cars it equips leave from Durban and Coega for Europe. Its real customer is the European driver.</p></div>
-      <div class="sa-chips"><span class="chip">~450 employees</span><span class="chip">IATF 16949</span><span class="chip">Follow-the-customer FDI</span></div>`,
+      <div class="sa-chips"><span class="chip">293 employees · 2025</span><span class="chip">IATF 16949</span><span class="chip">Follow-the-customer FDI</span></div>`,
     init(el) {
       const cv = el.querySelector('.sa-cv'), x = cv.getContext('2d'); x.scale(2, 2);
       const land = new Path2D(G.sa);
@@ -555,11 +555,11 @@
         <div style="display:flex;flex-direction:column;gap:16px">
           <div class="panel" data-s="1" data-fx="slide-r"><div class="tag">01 · The loss is financial, not operational</div><p>The business still makes an <b>operating profit (€27m)</b>. It is <b>€105m of financial costs</b> on the group's debt that turns it into a loss.</p></div>
           <div class="panel" data-s="2" data-fx="slide-r"><div class="tag">02 · But 2026 shows a profit?</div><p><b>+€24.4m</b> to September, thanks to <b>selling three companies in India</b> (€159m). Third quarter alone: about <b>−€32m</b>. The problem is not solved.</p></div>
-          <div class="panel" data-s="3" data-fx="slide-r"><div class="tag">03 · We do not go: we are already there</div><p>VW, BMW, Ford and Toyota build in SA and source next door. Leaving would mean <b>losing global programmes</b>, not saving money.</p></div>
+          <div class="panel" data-s="3" data-fx="slide-r"><div class="tag">03 · We do not go: we are already there</div><p>VW, BMW, Ford and Toyota build in SA and source next door. Leaving would mean <b>losing global programmes</b>. And the unit <b>makes money: €1.6m</b> before tax in 2025.</p></div>
           <div class="panel" data-s="4" data-fx="slide-r" style="border-color:var(--cyan);background:rgba(255,107,44,.1)"><div class="tag">04 · So South Africa must pay its own way</div><p>Customer-paid tooling, AIS grants and solar PPAs: SA must <b>generate cash that helps service the debt</b>, not consume it.</p></div>
         </div>
       </div>`,
-    notes: ['Ask it before the professor does: the group lost €81m in 2025. Why spend anything in South Africa?', '1: EBITDA €296m, operating profit +€27m, then −€105m of financial costs: net −€81m. Annual accounts 2025. South African results are not published separately.', '2: If asked about 2026: nine-month attributable profit €24.4m, but H1 was €56.4m with the India capital gain, so Q3 alone was about −€32m (our subtraction).', '3: Antolín is already there, next to its customers. Leaving loses programmes.', '4: Therefore our plan is capital-light: SA earns cash for the group, it does not ask for it.']
+    notes: ['Ask it before the professor does: the group lost €81m in 2025. Why spend anything in South Africa?', '1: EBITDA €296m, operating profit +€27m, then −€105m of financial costs: net −€81m. Annual accounts 2025. South African subsidiary: €1.6m profit before tax, €1.2m contribution to group result (annual accounts 2025).', '2: If asked about 2026: nine-month attributable profit €24.4m, but H1 was €56.4m with the India capital gain, so Q3 alone was about −€32m (our subtraction).', '3: Antolín is already there, next to its customers. Leaving loses programmes.', '4: Therefore our plan is capital-light: SA earns cash for the group, it does not ask for it.']
   },
 
   { id: 'roadmap', section: 'plan', title: 'Protect, Adapt, Scale', cam: [7000, -300, 1.2], steps: 4,
@@ -575,9 +575,9 @@
       <table class="tbl" data-s="4" data-fx="wipe" style="margin-top:70px;max-width:1300px">
         <tr><th>Indicator (proposed target)</th><th>Today (est.)</th><th>2030</th></tr>
         <tr><td>VWSA internal quality audit score</td><td>93%</td><td class="cyan">≥ 95%</td></tr>
-        <tr><td>Revenue from the largest customer (VW)</td><td>≈ 50%</td><td class="cyan">&lt; 40%</td></tr>
+        <tr><td>Revenue from the largest customer (VW)</td><td>≈ 50% (group: 23%)</td><td class="cyan">&lt; 40%</td></tr>
         <tr><td>Sales from smart or lighting modules</td><td>0% · passive parts only</td><td class="cyan">15%</td></tr>
-        <tr><td>Renewable share of plant electricity</td><td>≈ 10% (group: 24%)</td><td class="cyan">40%</td></tr>
+        <tr><td>Renewable share of plant electricity</td><td>Solar: 9–25% on site (group: 24.6%)</td><td class="cyan">40%</td></tr>
       </table>`,
     step(el, n) {
       el.querySelectorAll('.phase').forEach(p => p.classList.toggle('on', n >= +p.dataset.p));
