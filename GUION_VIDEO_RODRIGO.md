@@ -22,7 +22,7 @@
 | 1:58.5 | 5.8 s | So Antolín sells locally, but its real customer is the European driver. |
 | 2:05.0 | 9.2 s | It is an indirect exporter, and that dependence will come back again and again today. |
 | | | **04 · The plants** |
-| 2:15.9 | 5.4 s | Antolín South Africa employs around 450 people in four plants. |
+| 2:15.9 | 5.5 s | Antolín South Africa employs around 300 people at four sites. |
 | 2:22.0 | 4.6 s | In Kariega, in the Eastern Cape, it supplies Volkswagen's Polo. |
 | 2:27.3 | 8.2 s | In Rosslyn and Silverton, near Pretoria, it serves BMW's X3 and Ford's Ranger. |
 | 2:36.2 | 4.7 s | And in Durban it supports Toyota's Hilux and Fortuner. |
