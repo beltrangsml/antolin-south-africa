@@ -2,11 +2,11 @@
 window.SECTIONS = [
   { id: 'intro',   short: 'START',    name: 'Opening',                 speaker: 'Team',                        budget: 0   },
   { id: 'context', short: 'CONTEXT',  name: 'Context (video)',         speaker: 'Rodrigo Morales',             budget: 218 },
-  { id: 'entry',   short: 'ENTRY',    name: 'Entry mode',              speaker: 'Santi Sanchez',               budget: 204 },
-  { id: 'oli',     short: 'OLI · JIS',name: 'OLI & Just-in-Sequence',  speaker: 'Sara Gamez',                  budget: 204 },
-  { id: 'risk',    short: 'RISK',     name: 'Regulation & risk',       speaker: 'Maria Victoria Rui Sanchez',  budget: 204 },
-  { id: 'plan',    short: 'PLAN',     name: 'Plan 2027–2030',          speaker: 'Lucia Camacho',               budget: 204 },
-  { id: 'close',   short: 'VERDICT',  name: 'Capital & verdict',       speaker: 'Beltran Garcia San Miguel',   budget: 204 }
+  { id: 'entry',   short: 'ENTRY',    name: 'Entry mode',              speaker: 'Santiago Sánchez Ruíz',               budget: 204 },
+  { id: 'oli',     short: 'OLI · JIS',name: 'OLI & Just-in-Sequence',  speaker: 'Sara Gámez',                  budget: 204 },
+  { id: 'risk',    short: 'RISK',     name: 'Regulation & risk',       speaker: 'María Victoria Ruisanchez',  budget: 204 },
+  { id: 'plan',    short: 'PLAN',     name: 'Plan 2027–2030',          speaker: 'Lucía Camacho',               budget: 204 },
+  { id: 'close',   short: 'VERDICT',  name: 'Capital & verdict',       speaker: 'Beltrán García San Miguel',   budget: 204 }
 ];
 window.TOTAL_BUDGET = 21 * 60;
 

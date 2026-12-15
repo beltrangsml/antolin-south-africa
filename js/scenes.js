@@ -57,7 +57,7 @@
         <h2 class="t-line2" data-split>in South Africa</h2>
         <div class="t-rule"></div>
         <div class="t-sub"><span>Protect</span><i>·</i><span>Adapt</span><i>·</i><span>then Scale</span></div>
-        <div class="t-team">${['Rodrigo Morales', 'Santi Sanchez', 'Sara Gamez', 'Maria Victoria Rui Sanchez', 'Lucia Camacho', 'Beltran Garcia San Miguel'].map((n, i) => `<span style="--i:${i}">${n}</span>`).join('')}</div>
+        <div class="t-team">${['Rodrigo Morales', 'Santiago Sánchez Ruíz', 'Sara Gámez', 'María Victoria Ruisanchez', 'Lucía Camacho', 'Beltrán García San Miguel'].map((n, i) => `<span style="--i:${i}">${n}</span>`).join('')}</div>
       </div>
       <div class="t-start">PRESS → TO START</div>`,
     notes: ['Wait for silence. Pressing → starts Rodrigo\'s video.']
@@ -681,7 +681,7 @@
           <span class="chip">ENTRY MODE: RIGHT THEN</span><span class="chip">RISK: EUROPE + PARENT FINANCES</span><span class="chip">NEXT MOVE: CAPITAL-LIGHT</span></div>
         <div data-s="2" style="margin-top:60px;text-align:center">
           <div class="big" style="font-size:64px">Thank you. <span class="cyan">Questions?</span></div>
-          <div class="t-team" style="margin-top:24px"><span>Rodrigo Morales</span><span>Santi Sanchez</span><span>Sara Gamez</span><span>Maria Victoria Rui Sanchez</span><span>Lucia Camacho</span><span>Beltran Garcia San Miguel</span></div>
+          <div class="t-team" style="margin-top:24px"><span>Rodrigo Morales</span><span>Santiago Sánchez Ruíz</span><span>Sara Gámez</span><span>María Victoria Ruisanchez</span><span>Lucía Camacho</span><span>Beltrán García San Miguel</span></div>
         </div>
       </div>`,
     notes: ['Pause after "then Scale".', 'Step 1: the one-line recommendation.', 'Step 2: thank you + questions. Whole team steps forward.']

@@ -8,4 +8,4 @@ Interactive presentation for the Internationalization Strategy case defence (UFV
 - P: presenter view (notes + next scene) · F: fullscreen · H: all shortcuts
 - See `LEEME.md` (Spanish) for the full guide.
 
-Team: Rodrigo Morales · Santi Sanchez · Sara Gamez · Maria Victoria Rui Sanchez · Lucia Camacho · Beltran Garcia San Miguel
+Team: Rodrigo Morales · Santiago Sánchez Ruíz · Sara Gámez · María Victoria Ruisanchez · Lucía Camacho · Beltrán García San Miguel
